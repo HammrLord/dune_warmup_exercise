@@ -6,6 +6,7 @@ Kindly follow these steps to reproduce the exact metrics and charts discussed in
 
 ## 1. Reproduction Steps
 **OS Compatibility:** This benchmarking suite uses the Unix-only `resource` module to track OS-level CPU context switches. It is fully supported on macOS and Linux, but will not run natively on standard Windows environments.
+
 *Note: The script uses iostat to measure disk I/O. Kindly install it if not already installed. Otherwise it will give 0 values by default.*
 
 Install the required plotting dependencies:
