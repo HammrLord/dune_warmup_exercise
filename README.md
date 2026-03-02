@@ -5,6 +5,9 @@ This repository contains my implementation of the evaluation task for GSoC-26. I
 Kindly follow these steps to reproduce the exact metrics and charts discussed in the final report.
 
 ## 1. Reproduction Steps
+**OS Compatibility:** This benchmarking suite uses the Unix-only `resource` module to track OS-level CPU context switches. It is fully supported on macOS and Linux, but will not run natively on standard Windows environments.
+*Note: The script uses iostat to measure disk I/O. Kindly install it if not already installed. Otherwise it will give 0 values by default.*
+
 Install the required plotting dependencies:
 ```bash
 pip install -r requirements.txt
@@ -19,7 +22,6 @@ If you cannot grant `sudo` privileges or are running in an automated CI environm
 ```bash
 python run.py --no-cache-flush
 ```
-*Note: The script uses iostat to measure disk I/O. Kindly install it if not already installed. Otherwise it will give 0 values by default.*
 
 
 ### 2. Review Generated Artifacts
